@@ -51,7 +51,7 @@ Created LLM-based workflows using Python, LangChain, and OpenAI APIs for busines
 ## 📫 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/likhitha-pavani/">
+  <a href="https://www.linkedin.com">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:mlikhitha33@gmail.com">
