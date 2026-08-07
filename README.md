@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Likhitha 👋</h1>
 
-<h3 align="center"> Data Engineering | BI | AI Automation</h3>
+<h3 align="center"> Data Engineering | AI Automation</h3>
 
 <p align="center">
 I enjoy building data pipelines, dashboards, analytics solutions, and AI-powered workflows that turn raw data into business decisions.
