@@ -29,16 +29,12 @@ I enjoy building data pipelines, dashboards, analytics solutions, and AI-powered
 
 ### 🤖 AI & Data Science
 - Generative AI and agentic systems using RAG, LLMs, vector search, and structured reasoning
-- AI-powered decision-support systems with human-in-the-loop workflows and auditable outputs
 - Machine learning and NLP solutions for real-world business problems
-- LLM applications with prompt engineering, evaluation, citations, and responsible AI practices
 - Data science workflows for experimentation, modeling, feature engineering, and analytical insights
 
 ### 📈 Data Analytics & BI
-- Business intelligence dashboards using Tableau and Power BI
-- Analytical solutions that transform complex datasets into actionable business insights
+- Business intelligence dashboards using Python, Tableau and Power BI
 - KPI frameworks, trend analysis, segmentation, and operational reporting
-- SQL- and Python-based data analysis and visualization
 
 ### ⚙️ Data Engineering
 - End-to-end data pipelines using Python, SQL, Airflow, Docker, and cloud data platforms
