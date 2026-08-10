@@ -27,12 +27,23 @@ I enjoy building data pipelines, dashboards, analytics solutions, and AI-powered
 
 ## 📊 What I Build
 
-- End-to-end BI dashboards using Tableau and Power BI  
-- ETL/ELT workflows using Python, SQL, Airflow, and Snowflake  
-- Data pipelines for analytics and reporting  
-- AI automation workflows using Python, LangChain, OpenAI APIs, and n8n  
-- Business reporting for healthcare, retail, and operations use cases  
+### 🤖 AI & Data Science
+- Generative AI and agentic systems using RAG, LLMs, vector search, and structured reasoning
+- AI-powered decision-support systems with human-in-the-loop workflows and auditable outputs
+- Machine learning and NLP solutions for real-world business problems
+- LLM applications with prompt engineering, evaluation, citations, and responsible AI practices
+- Data science workflows for experimentation, modeling, feature engineering, and analytical insights
 
+### 📈 Data Analytics & BI
+- Business intelligence dashboards using Tableau and Power BI
+- Analytical solutions that transform complex datasets into actionable business insights
+- KPI frameworks, trend analysis, segmentation, and operational reporting
+- SQL- and Python-based data analysis and visualization
+
+### ⚙️ Data Engineering
+- End-to-end data pipelines using Python, SQL, Airflow, Docker, and cloud data platforms
+- ETL/ELT workflows designed for reliable analytics and downstream BI
+- Data modeling and analytical datasets for scalable reporting
 ---
 
 ## 🚀 Featured Projects
